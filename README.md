@@ -1,5 +1,7 @@
 # From sole proprietor to LLC without an unpaid day (2027)
 
+> **December 26, 2026 Peak Filing Update:** Official 51-state LLC approval times, live queue dates, Florida Sunbiz closure (Dec 30 5 p.m. to Jan 4 8 a.m.), and IRS online EIN outage (Dec 29 2 p.m. ET to Jan 4 6 a.m. ET) are live in the [Interactive Filing-Times Tracker](https://founden-bot.github.io/us-llc-fees-2027/filing-times.html), [Hugging Face Dataset](https://huggingface.co/datasets/llcformation/llc-filing-times-by-state), and [LLCformation.cc/how-long-does-it-take-to-form-an-llc](https://llcformation.cc/how-long-does-it-take-to-form-an-llc?utm_source=github&utm_medium=readme&utm_campaign=crosslink-dec26). Run full Year-1 and S-Corp break-even math in the [2027 True Cost Calculator](https://llcformation.cc/llc-cost-calculator?utm_source=github&utm_medium=readme&utm_campaign=crosslink-dec26).
+
 > **Interactive 2027 Calculator & Shareable PNG Cards:** Run all 50 states + DC (DIY fees, registered agent, annual report due dates & S-Corp break-even) at https://llcformation.cc/llc-cost-calculator · Machine-readable feeds (CC BY 4.0): `https://llcformation.cc/api/v1/true-cost-2027.md` | `.json` | `.csv` · Q1 2027 Launch Kit ($29): https://llcformation.cc/q1-launch-kit
 
 
@@ -141,6 +143,6 @@ Compiled by [LLCformation.cc](https://llcformation.cc/sole-proprietor-to-llc?utm
 
 ## Self-Serve Q1 2027 Launch Kit & Free Embeddable Calculator
 
-- **Q1 2027 US-LLC Launch Compliance & Banking-Readiness Kit ($29 one-time):** [https://llcformation.cc/q1-launch-kit](https://llcformation.cc/q1-launch-kit?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) — instant `.zip` folder customized to your state and country (verified PDF launch plan, 3-year statutory `.ics` compliance calendar with BEA Form BE-13 & Form 5472 dates, owner ledger `.csv`, and 5 pre-filled corporate papers in Word `.docx` + fillable `.pdf`; 14-day refund guarantee).
-- **Free Embeddable 50-State Calculator Widget (CC BY 4.0):** [https://llcformation.cc/embed-widget](https://llcformation.cc/embed-widget?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) — 1-line script or iframe for CPA blogs, startup handbooks, and founder wikis.
+- **Q1 2027 US-LLC Launch Compliance & Banking-Readiness Kit ($29 one-time):** [https://llcformation.cc/q1-launch-kit](https://llcformation.cc/q1-launch-kit?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027)  -  instant `.zip` folder customized to your state and country (verified PDF launch plan, 3-year statutory `.ics` compliance calendar with BEA Form BE-13 & Form 5472 dates, owner ledger `.csv`, and 5 pre-filled corporate papers in Word `.docx` + fillable `.pdf`; 14-day refund guarantee).
+- **Free Embeddable 50-State Calculator Widget (CC BY 4.0):** [https://llcformation.cc/embed-widget](https://llcformation.cc/embed-widget?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027)  -  1-line script or iframe for CPA blogs, startup handbooks, and founder wikis.
 - **Interactive Hugging Face Space Calculator:** [https://huggingface.co/spaces/llcformation/us-llc-2027-jan1-launch-kit-calculator](https://huggingface.co/spaces/llcformation/us-llc-2027-jan1-launch-kit-calculator)
