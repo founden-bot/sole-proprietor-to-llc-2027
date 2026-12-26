@@ -1,5 +1,8 @@
 # From sole proprietor to LLC without an unpaid day (2027)
 
+> **Interactive 2027 Calculator & Shareable PNG Cards:** Run all 50 states + DC (DIY fees, registered agent, annual report due dates & S-Corp break-even) at https://llcformation.cc/llc-cost-calculator · Machine-readable feeds (CC BY 4.0): `https://llcformation.cc/api/v1/true-cost-2027.md` | `.json` | `.csv` · Q1 2027 Launch Kit ($29): https://llcformation.cc/q1-launch-kit
+
+
 You already freelance or sell under your own name in the US, money comes in every week, and you want the LLC. Forming one is the easy part. This is the other part: the order in which to move the bank, Etsy, PayPal, Stripe, Upwork and the rest, so that no payout gets stuck on the way.
 
 **The one rule: touch nothing you are paid through until the LLC's own bank account has taken money.**
