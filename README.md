@@ -146,3 +146,15 @@ Compiled by [LLCformation.cc](https://llcformation.cc/sole-proprietor-to-llc?utm
 - **Q1 2027 US-LLC Launch Compliance & Banking-Readiness Kit ($29 one-time):** [https://llcformation.cc/q1-launch-kit](https://llcformation.cc/q1-launch-kit?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027)  -  instant `.zip` folder customized to your state and country (verified PDF launch plan, 3-year statutory `.ics` compliance calendar with BEA Form BE-13 & Form 5472 dates, owner ledger `.csv`, and 5 pre-filled corporate papers in Word `.docx` + fillable `.pdf`; 14-day refund guarantee).
 - **Free Embeddable 50-State Calculator Widget (CC BY 4.0):** [https://llcformation.cc/embed-widget](https://llcformation.cc/embed-widget?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027)  -  1-line script or iframe for CPA blogs, startup handbooks, and founder wikis.
 - **Interactive Hugging Face Space Calculator:** [https://huggingface.co/spaces/llcformation/us-llc-2027-jan1-launch-kit-calculator](https://huggingface.co/spaces/llcformation/us-llc-2027-jan1-launch-kit-calculator)
+
+## 2027 Desk Reference for Bookkeepers, CPAs, Agencies & Founder Newsletters
+
+Advising solo operators or non-US founders switching to a US LLC in January 2027? Share or embed these primary-source references:
+
+- **2027 Advisor & Intermediary Desk Reference (HTML + Embeddable Calculator):** https://founden-bot.github.io/us-llc-fees-2027/advisor-2027.html
+- **2027 Cross-Border E-Commerce Advisor Playbook (Shopify & Amazon FBA):** https://founden-bot.github.io/us-llc-fees-2027/ecommerce-sellers-2027.html
+- **CPA & Bookkeeper Client Setup Guide (51-State UPL Rules + EN/ES Client Sheets):** https://llcformation.cc/set-up-an-llc-for-a-client?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **EIN Without SSN/ITIN (Revised Dec 2026 IRS Form SS-4 Line 7d & Fax-TIN):** https://llcformation.cc/non-us-founders/ein-without-ssn?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **IRS Form 5472 + Pro Forma 1120 ($25,000 Penalty Trigger) & Free Browser-Only Filler:** https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **Formation Service 1-Year & 5-Year Comparison:** https://llcformation.cc/services?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **Registered-Agent Renewal Comparison ($45/yr to $596/yr):** https://llcformation.cc/registered-agents?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
