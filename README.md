@@ -135,3 +135,9 @@ Open an issue with the page that says so. These companies change their rules wit
 ## Source and license
 
 Compiled by [LLCformation.cc](https://llcformation.cc/sole-proprietor-to-llc?utm_source=github&utm_medium=readme&utm_campaign=sole-proprietor-to-llc-source) from each company's own help pages, the IRS's and the states' own pages, read on December 24, 2026. Free to reuse with credit (CC BY 4.0). This is general information, not legal or tax advice, and LLCformation.cc is not a law firm or an accountant.
+
+## Self-Serve Q1 2027 Launch Kit & Free Embeddable Calculator
+
+- **Q1 2027 US-LLC Launch Compliance & Banking-Readiness Kit ($29 one-time):** [https://llcformation.cc/q1-launch-kit](https://llcformation.cc/q1-launch-kit?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) — instant `.zip` folder customized to your state and country (verified PDF launch plan, 3-year statutory `.ics` compliance calendar with BEA Form BE-13 & Form 5472 dates, owner ledger `.csv`, and 5 pre-filled corporate papers in Word `.docx` + fillable `.pdf`; 14-day refund guarantee).
+- **Free Embeddable 50-State Calculator Widget (CC BY 4.0):** [https://llcformation.cc/embed-widget](https://llcformation.cc/embed-widget?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027) — 1-line script or iframe for CPA blogs, startup handbooks, and founder wikis.
+- **Interactive Hugging Face Space Calculator:** [https://huggingface.co/spaces/llcformation/us-llc-2027-jan1-launch-kit-calculator](https://huggingface.co/spaces/llcformation/us-llc-2027-jan1-launch-kit-calculator)
